@@ -9,7 +9,7 @@ from groq import Groq
 # ---------------------------------------------------------------
 st.set_page_config(page_title="PMS Punjab GK Assistant", page_icon="📘", layout="wide")
 
-MODEL = "llama-3.3-70b-versatile"  # free-tier Groq model
+MODEL = "openai/gpt-oss-120b"  # free-tier Groq model
 
 SYSTEM = (
     "You are an expert tutor for the Punjab PMS (PPSC) competitive exam. "
