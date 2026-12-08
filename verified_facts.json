@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sample-record-001",
+    "subject": "Punjab GK",
+    "topic": "How to add verified facts",
+    "year": "2025",
+    "fact": "Replace this instructional sample with a fact copied from an official 2025 or 2026 document.",
+    "answer": "Add the exact verified fact, date, statistic or legal provision here.",
+    "source": "Paste the official source URL here",
+    "tags": [
+      "template",
+      "do-not-use-as-exam-fact"
+    ]
+  }
+]
